@@ -26,15 +26,6 @@ api-playground/
 └── utils/
     └── helpers.py            ← timer, retry, cosine_similarity, cost estimate
 
-Getting Started
-
-git clone https://github.com/<your-username>/api-playground.git
-cd api-playground
-
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-
-pip install -r requirements.txt
 
 cp .env.example .env
 # Add the credentials for the APIs you want to explore.
