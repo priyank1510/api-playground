@@ -1,0 +1,15 @@
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# ─── AI / LLM ─────────────────────────────────────────────────────────────────
+openai>=1.30.0
+anthropic>=0.30.0
+groq>=0.9.0
+cohere>=5.5.0
+huggingface_hub>=0.23.0
+
+# ─── DATA / CLOUD ─────────────────────────────────────────────────────────────
+boto3>=1.34.0                  # AWS (S3, DynamoDB, Lambda, etc.)
+snowflake-connector-python>=3.10.0
+google-cloud-bigquery>=3.24.0
